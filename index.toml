@@ -74,6 +74,10 @@ hash = "4e06377f6d2b8df335b51e22f8da6b2e75a6854ddd4b1da1e98a0422cdc1788a"
 metafile = true
 
 [[files]]
+file = "mods/Slate_Work-3.1.0-hex-pre64-attrfix.jar"
+hash = "fecff11c317939cfc26e747d0389934776f8bc6c248d4688b3a9950341d5a27c"
+
+[[files]]
 file = "mods/accessories.pw.toml"
 hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
 metafile = true
@@ -705,11 +709,6 @@ metafile = true
 [[files]]
 file = "mods/simulated-copycats.pw.toml"
 hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
-metafile = true
-
-[[files]]
-file = "mods/slate-work.pw.toml"
-hash = "964351fce04b9aea3a111537e70a52453e9552f4233f5545a761168bad5f91ed"
 metafile = true
 
 [[files]]
