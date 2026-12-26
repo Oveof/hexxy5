@@ -2,3 +2,6 @@ name,source,branch,commit,artifact
 hexcasting-fabric-1.21.1-0.12.0-devel-pre-64.jar,https://github.com/FallingColors/HexMod.git,1.21,7d5c1576c6bd1044bfe438ad8a8cc7e39529ccb4,https://ci.blamejared.com/job/petrakat/job/Hexcasting/job/1.21/64/artifact/Fabric/build/libs/hexcasting-fabric-1.21.1-0.12.0-devel-pre-64.jar
 styled-chat-2.6.1+1.21.jar,https://github.com/alexyzer/StyledChat.git,1.21-softer-mixin,3a696870d86a307469608424ed68bc9f8416538e
 hexcassettes-fabric-1.0.1+1.21.1.jar,https://github.com/Real-Luxof/hexcassettes.git,1.21.1,dd04e8c684da81a28d7c71952858eeab86cff53e,--inaccurate?
+hexdebug-0.9.2+1.21.1-splicing.jar,https://github.com/object-Object/HexDebug.git,port/1.21.1-splicing,41cfaafe2961ac2867954c34f64d8eb9ba3fbc07,--local build: 1.21.1 port staged on top of this commit (not yet committed)
+hexsigils-0.1.0.jar,local (repos/agent/hexsigils),main,5f6ee828b316f89a37f4e6533bf6cb6656236fd4,--local build
+hexxyfixes-1.0.0.jar,local (repos/agent/hexxyfixes),main,ec22dbfad3c76bb5ec9f04b4b2c1c028ba636416,--local build
