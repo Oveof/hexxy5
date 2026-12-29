@@ -339,7 +339,7 @@ file = "mods/hextra.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/hexxyfixes-1.0.0.jar"
+file = "mods/hexxyfixes-1.2.0.jar"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
