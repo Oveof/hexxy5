@@ -5,3 +5,4 @@ hexcassettes-fabric-1.0.1+1.21.1.jar,https://github.com/Real-Luxof/hexcassettes.
 hexdebug-0.9.2+1.21.1-splicing.jar,https://github.com/object-Object/HexDebug.git,port/1.21.1-splicing,41cfaafe2961ac2867954c34f64d8eb9ba3fbc07,--local build: 1.21.1 port staged on top of this commit (not yet committed), built 2026-12-27
 hexsigils-0.1.0.jar,local (repos/agent/hexsigils),main,d0f3bd064499014d1a6f2b091a601761e2989a3a,--local build
 hexxyfixes-1.2.0.jar,local (repos/agent/hexxyfixes),main,2d12e1e09b5237e7358fc723e6e8a2e90b260ee3,--local build
+hexarsenal-0.1.0.jar,local (repos/agent/hexarsenal),main,30ab020d5d02a3f51c4750da4925a5b7d51a4599,--local build of the uncommitted working tree on top of this commit (constructs), built 2026-12-31

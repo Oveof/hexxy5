@@ -322,6 +322,9 @@ file = "mods/hexal.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/hexarsenal-0.1.0.jar"
+
+[[files]]
 file = "mods/hexcassettes.pw.toml"
 metafile = true
 
