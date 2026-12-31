@@ -664,4 +664,8 @@ file = "mods/zeta.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/zoomify.pw.toml"
+metafile = true
+
+[[files]]
 file = "scripts/recipes/merge_phials.zs"
