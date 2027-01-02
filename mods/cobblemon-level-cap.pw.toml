@@ -1,0 +1,13 @@
+name = "Cobblemon Level Cap"
+filename = "cobblelvlcap-fabric-1.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jcuTlkWe/versions/1yEFqF9k/cobblelvlcap-fabric-1.2.3.jar"
+hash-format = "sha512"
+hash = "ddafd511f66a15aac9f9df4f11877cdfed1a4b35b9adc983a1b484a1a3c212defee06f3f2f2989c7a2ded9dcca974c53aded543dff5102e3fb436f45244507f6"
+
+[update]
+[update.modrinth]
+mod-id = "jcuTlkWe"
+version = "1yEFqF9k"

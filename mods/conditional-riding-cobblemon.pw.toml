@@ -1,0 +1,13 @@
+name = "Conditional Riding [Cobblemon]"
+filename = "conditional-riding-fabric-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bS53FEgC/versions/9nqSADWM/conditional-riding-fabric-0.2.2.jar"
+hash-format = "sha512"
+hash = "a9242db8abe1280df9bdea1f95e0974d45b3bfd7f26b73ec044b86c70d449b8438b2a088dcc2be488f96846eb5bad3add0f142d3f337b8d7470d0a27235f5ea0"
+
+[update]
+[update.modrinth]
+mod-id = "bS53FEgC"
+version = "9nqSADWM"

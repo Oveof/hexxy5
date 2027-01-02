@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": {
+      "id": "cobblemon:poke_ball"
+    },
+    "title": "Gym Badges",
+    "description": "Pok\u00e9mon above your level cap won't obey you in battle. Your cap starts at 20 and each badge raises it by 10. Earn a badge by beating a gym at your cap - 5 or higher. /trigger badges shows your progress",
+    "background": "minecraft:textures/block/smooth_stone.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

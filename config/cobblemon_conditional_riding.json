@@ -1,0 +1,29 @@
+{
+  "debug": false,
+  "enabled": true,
+  "messagesInHotbar": true,
+  "global": {
+    "enabled": true,
+    "negation": false,
+    "message": "You need 6 gym badges to fly on %1$s.",
+    "rules": [
+      {
+        "variant": "match_any",
+        "requirements": [
+          {
+            "variant": "negate",
+            "inner": {
+              "variant": "riding_style",
+              "ridingStyle": "AIR"
+            }
+          },
+          {
+            "variant": "advancement",
+            "requiredAdvancement": "gymbadges:badges/flight"
+          }
+        ]
+      }
+    ]
+  },
+  "custom": {}
+}

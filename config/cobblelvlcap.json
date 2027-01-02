@@ -1,0 +1,22 @@
+{
+  "useLuckPerms": false,
+  "defaultCap": 20,
+  "byTag": {
+    "gb_cap_30": 30,
+    "gb_cap_40": 40,
+    "gb_cap_50": 50,
+    "gb_cap_60": 60,
+    "gb_cap_70": 70,
+    "gb_cap_80": 80,
+    "gb_cap_90": 90,
+    "gb_cap_100": 100
+  },
+  "allowCommandBypass": true,
+  "allowOpGamemodeBypass": false,
+  "enableExperienceCap": true,
+  "enableTradeCap": false,
+  "denyPcToPartyAboveCap": false,
+  "usePartyHighestAsCaptureCap": false,
+  "denyBattleAboveCap": false,
+  "denyCaptureAboveCap": false
+}

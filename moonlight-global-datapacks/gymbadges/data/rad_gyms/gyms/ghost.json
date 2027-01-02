@@ -1,0 +1,997 @@
+{
+  "exit_block_pos": {
+    "x": 18.0,
+    "y": 2.0,
+    "z": 17.0
+  },
+  "id": "ghost",
+  "interior_template": "rad_gyms:interior/default",
+  "player_spawn_relative": {
+    "pos": {
+      "x": 18.5,
+      "y": 2.0,
+      "z": 8.5
+    },
+    "yaw": 0.0
+  },
+  "rewards": [
+    {
+      "type": "rad_gyms:loot_table",
+      "id": "rad_gyms:gyms/default/shared_loot_table",
+      "max_level": 100,
+      "min_level": 1
+    },
+    {
+      "type": "rad_gyms:loot_table",
+      "id": "rad_gyms:gyms/default/common_loot_table",
+      "max_level": 25,
+      "min_level": 1
+    },
+    {
+      "type": "rad_gyms:loot_table",
+      "id": "rad_gyms:gyms/default/uncommon_loot_table",
+      "max_level": 50,
+      "min_level": 26
+    },
+    {
+      "type": "rad_gyms:loot_table",
+      "id": "rad_gyms:gyms/default/rare_loot_table",
+      "max_level": 75,
+      "min_level": 51
+    },
+    {
+      "type": "rad_gyms:loot_table",
+      "id": "rad_gyms:gyms/default/epic_loot_table",
+      "max_level": 100,
+      "min_level": 76
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:1}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 1,
+      "max_level": 1
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:2}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 2,
+      "max_level": 2
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:3}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 3,
+      "max_level": 3
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:4}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 4,
+      "max_level": 4
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:5}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 5,
+      "max_level": 5
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:6}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 6,
+      "max_level": 6
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:7}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 7,
+      "max_level": 7
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:8}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 8,
+      "max_level": 8
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:9}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 9,
+      "max_level": 9
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:10}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 10,
+      "max_level": 10
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:11}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 11,
+      "max_level": 11
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:12}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 12,
+      "max_level": 12
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:13}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 13,
+      "max_level": 13
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:14}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 14,
+      "max_level": 14
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:15}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 15,
+      "max_level": 15
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:16}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 16,
+      "max_level": 16
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:17}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 17,
+      "max_level": 17
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:18}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 18,
+      "max_level": 18
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:19}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 19,
+      "max_level": 19
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:20}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 20,
+      "max_level": 20
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:21}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 21,
+      "max_level": 21
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:22}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 22,
+      "max_level": 22
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:23}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 23,
+      "max_level": 23
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:24}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 24,
+      "max_level": 24
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:25}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 25,
+      "max_level": 25
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:26}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 26,
+      "max_level": 26
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:27}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 27,
+      "max_level": 27
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:28}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 28,
+      "max_level": 28
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:29}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 29,
+      "max_level": 29
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:30}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 30,
+      "max_level": 30
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:31}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 31,
+      "max_level": 31
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:32}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 32,
+      "max_level": 32
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:33}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 33,
+      "max_level": 33
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:34}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 34,
+      "max_level": 34
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:35}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 35,
+      "max_level": 35
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:36}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 36,
+      "max_level": 36
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:37}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 37,
+      "max_level": 37
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:38}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 38,
+      "max_level": 38
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:39}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 39,
+      "max_level": 39
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:40}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 40,
+      "max_level": 40
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:41}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 41,
+      "max_level": 41
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:42}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 42,
+      "max_level": 42
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:43}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 43,
+      "max_level": 43
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:44}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 44,
+      "max_level": 44
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:45}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 45,
+      "max_level": 45
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:46}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 46,
+      "max_level": 46
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:47}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 47,
+      "max_level": 47
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:48}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 48,
+      "max_level": 48
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:49}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 49,
+      "max_level": 49
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:50}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 50,
+      "max_level": 50
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:51}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 51,
+      "max_level": 51
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:52}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 52,
+      "max_level": 52
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:53}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 53,
+      "max_level": 53
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:54}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 54,
+      "max_level": 54
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:55}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 55,
+      "max_level": 55
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:56}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 56,
+      "max_level": 56
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:57}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 57,
+      "max_level": 57
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:58}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 58,
+      "max_level": 58
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:59}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 59,
+      "max_level": 59
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:60}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 60,
+      "max_level": 60
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:61}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 61,
+      "max_level": 61
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:62}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 62,
+      "max_level": 62
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:63}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 63,
+      "max_level": 63
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:64}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 64,
+      "max_level": 64
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:65}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 65,
+      "max_level": 65
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:66}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 66,
+      "max_level": 66
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:67}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 67,
+      "max_level": 67
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:68}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 68,
+      "max_level": 68
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:69}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 69,
+      "max_level": 69
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:70}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 70,
+      "max_level": 70
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:71}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 71,
+      "max_level": 71
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:72}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 72,
+      "max_level": 72
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:73}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 73,
+      "max_level": 73
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:74}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 74,
+      "max_level": 74
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:75}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 75,
+      "max_level": 75
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:76}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 76,
+      "max_level": 76
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:77}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 77,
+      "max_level": 77
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:78}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 78,
+      "max_level": 78
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:79}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 79,
+      "max_level": 79
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:80}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 80,
+      "max_level": 80
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:81}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 81,
+      "max_level": 81
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:82}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 82,
+      "max_level": 82
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:83}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 83,
+      "max_level": 83
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:84}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 84,
+      "max_level": 84
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:85}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 85,
+      "max_level": 85
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:86}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 86,
+      "max_level": 86
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:87}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 87,
+      "max_level": 87
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:88}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 88,
+      "max_level": 88
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:89}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 89,
+      "max_level": 89
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:90}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 90,
+      "max_level": 90
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:91}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 91,
+      "max_level": 91
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:92}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 92,
+      "max_level": 92
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:93}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 93,
+      "max_level": 93
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:94}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 94,
+      "max_level": 94
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:95}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 95,
+      "max_level": 95
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:96}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 96,
+      "max_level": 96
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:97}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 97,
+      "max_level": 97
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:98}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 98,
+      "max_level": 98
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:99}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 99,
+      "max_level": 99
+    },
+    {
+      "type": "rad_gyms:command",
+      "execute": "function gymbadges:won {type:\"ghost\",level:100}",
+      "as_server": false,
+      "op_level": 2,
+      "min_level": 100,
+      "max_level": 100
+    }
+  ],
+  "trainers": [
+    {
+      "type": "generated",
+      "ai": {
+        "type": "rct"
+      },
+      "bag": [
+        {
+          "item": "cobblemon:hyper_potion",
+          "quantity": 2
+        }
+      ],
+      "battle_rules": {
+        "max_item_uses": 5
+      },
+      "elemental_types": [
+        "ghost"
+      ],
+      "formats": [
+        "singles"
+      ],
+      "generator": "bst",
+      "id": "trainer_junior",
+      "leader": false,
+      "level_thresholds": [
+        {
+          "amount": 2,
+          "until_level": 25
+        },
+        {
+          "amount": 3,
+          "until_level": 50
+        },
+        {
+          "amount": 4,
+          "until_level": 100
+        }
+      ],
+      "name": "rad_gyms.npc.trainer_junior",
+      "spawn_relative": {
+        "pos": {
+          "x": 12.5,
+          "y": 3.0,
+          "z": 12.5
+        },
+        "yaw": -42.5
+      }
+    },
+    {
+      "type": "generated",
+      "ai": {
+        "type": "rct"
+      },
+      "bag": [
+        {
+          "item": "cobblemon:hyper_potion",
+          "quantity": 2
+        }
+      ],
+      "battle_rules": {
+        "max_item_uses": 5
+      },
+      "elemental_types": [
+        "ghost"
+      ],
+      "formats": [
+        "singles",
+        "doubles"
+      ],
+      "generator": "bst",
+      "id": "trainer_senior",
+      "leader": false,
+      "level_thresholds": [
+        {
+          "amount": 3,
+          "until_level": 25
+        },
+        {
+          "amount": 4,
+          "until_level": 50
+        },
+        {
+          "amount": 5,
+          "until_level": 100
+        }
+      ],
+      "name": "rad_gyms.npc.trainer_senior",
+      "requires": "trainer_junior",
+      "spawn_relative": {
+        "pos": {
+          "x": 24.5,
+          "y": 3.0,
+          "z": 12.5
+        },
+        "yaw": 42.5
+      }
+    },
+    {
+      "type": "generated",
+      "ai": {
+        "type": "rct"
+      },
+      "bag": [
+        {
+          "item": "cobblemon:hyper_potion",
+          "quantity": 2
+        }
+      ],
+      "battle_rules": {
+        "max_item_uses": 5
+      },
+      "elemental_types": [
+        "ghost"
+      ],
+      "formats": [
+        "singles",
+        "doubles",
+        "triples"
+      ],
+      "generator": "bst",
+      "id": "trainer_leader",
+      "leader": true,
+      "level_thresholds": [
+        {
+          "amount": 4,
+          "until_level": 25
+        },
+        {
+          "amount": 5,
+          "until_level": 50
+        },
+        {
+          "amount": 6,
+          "until_level": 100
+        }
+      ],
+      "name": "rad_gyms.npc.leader",
+      "requires": "trainer_senior",
+      "spawn_relative": {
+        "pos": {
+          "x": 18.5,
+          "y": 3.0,
+          "z": 24.5
+        },
+        "yaw": 179.9
+      }
+    }
+  ]
+}

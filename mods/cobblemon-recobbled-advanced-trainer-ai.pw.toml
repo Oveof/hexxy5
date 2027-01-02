@@ -1,0 +1,13 @@
+name = "Cobblemon: Run & Bun(Advanced Trainer AI)"
+filename = "rbrctai-fabric-1.21.1-0.17.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KWljXemF/versions/BMHdSLr9/rbrctai-fabric-1.21.1-0.17.2-beta.jar"
+hash-format = "sha512"
+hash = "c21cd89a5c7e36000f0ebab9a28ec5710b156273a61adae9f0f931c53df60732a1e5d053be45a6edd0fd93517bae7aa18a562f5865eb9af3c63ee708c22a86ee"
+
+[update]
+[update.modrinth]
+mod-id = "KWljXemF"
+version = "BMHdSLr9"

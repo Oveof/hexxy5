@@ -10,6 +10,12 @@ file = "config/NCR-Client.json"
 file = "config/bobby.conf"
 
 [[files]]
+file = "config/cobblelvlcap.json"
+
+[[files]]
+file = "config/cobblemon_conditional_riding.json"
+
+[[files]]
 file = "config/create-client.toml"
 
 [[files]]
@@ -17,6 +23,9 @@ file = "config/fabrication/features.ini"
 
 [[files]]
 file = "config/fabrication/item_despawn.ini"
+
+[[files]]
+file = "config/gymobedience-no-pokemon-dimensions.json"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -90,6 +99,14 @@ file = "mods/armourers-workshop.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/asymmetric-battles-api.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/auth-me.pw.toml"
 metafile = true
 
@@ -138,6 +155,10 @@ file = "mods/cc-tweaked-forge.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/chipped.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 metafile = true
 
@@ -150,7 +171,19 @@ file = "mods/cloth-config.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-fight-or-flight-reborn.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-level-cap.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-recobbled-advanced-trainer-ai.pw.toml"
 metafile = true
 
 [[files]]
@@ -158,7 +191,15 @@ file = "mods/cobblemon.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/cobblemonraiddens.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/conditional-riding-cobblemon.pw.toml"
 metafile = true
 
 [[files]]
@@ -318,6 +359,9 @@ file = "mods/geckolib.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/gymobedience-1.1.0.jar"
+
+[[files]]
 file = "mods/hexal.pw.toml"
 metafile = true
 
@@ -335,6 +379,9 @@ file = "mods/hexcasting-fabric-1.21.1-0.12.0-devel-pre-64.jar"
 file = "mods/hexdebug-0.9.2+1.21.1-splicing.jar"
 
 [[files]]
+file = "mods/hexmon-0.1.0.jar"
+
+[[files]]
 file = "mods/hexsigils-0.1.0.jar"
 
 [[files]]
@@ -342,7 +389,7 @@ file = "mods/hextra.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/hexxyfixes-1.3.0.jar"
+file = "mods/hexxyfixes-1.5.0.jar"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -394,6 +441,10 @@ metafile = true
 
 [[files]]
 file = "mods/ledger.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/legendary-monuments.pw.toml"
 metafile = true
 
 [[files]]
@@ -537,6 +588,14 @@ file = "mods/quick-access.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/rad-gyms.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/rctapi.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/remove-terralith-intro-message.pw.toml"
 metafile = true
 
@@ -666,6 +725,147 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/bug.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/dark.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/dragon.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/electric.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/fairy.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/fighting.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/fire.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/flight.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/flying.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/ghost.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/grass.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/ground.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/ice.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/normal.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/poison.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/psychic.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/rock.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/root.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/steel.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/advancement/badges/water.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/key_hint.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/load.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/recount.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/show.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/tick.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/gymbadges/function/won.mcfunction"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/minecraft/tags/function/load.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/minecraft/tags/function/tick.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/bug.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/dark.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/dragon.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/electric.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/fairy.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/fighting.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/fire.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/flying.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/ghost.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/grass.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/ground.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/ice.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/normal.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/poison.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/psychic.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/rock.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/steel.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/data/rad_gyms/gyms/water.json"
+
+[[files]]
+file = "moonlight-global-datapacks/gymbadges/pack.mcmeta"
 
 [[files]]
 file = "scripts/recipes/merge_phials.zs"

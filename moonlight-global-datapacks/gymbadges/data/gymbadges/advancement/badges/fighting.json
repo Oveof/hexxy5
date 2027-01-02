@@ -1,0 +1,21 @@
+{
+  "parent": "gymbadges:badges/root",
+  "display": {
+    "icon": {
+      "id": "cobblemon:fighting_gem"
+    },
+    "title": "Knuckle Badge",
+    "description": "Beat the Fighting gym at your level cap. Your Pok\u00e9mon obey you 10 levels higher",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "gymbadges:recount"
+  }
+}

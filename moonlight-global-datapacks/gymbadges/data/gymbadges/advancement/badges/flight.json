@@ -1,0 +1,18 @@
+{
+  "parent": "gymbadges:badges/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra"
+    },
+    "title": "Sky Rider",
+    "description": "Earn 6 badges to fly on Pok\u00e9mon",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
